@@ -2,12 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://koyta.org/</loc></url>
   <url><loc>https://koyta.org/projects</loc></url>
+  <url><loc>https://koyta.org/projects/gallery</loc></url>
   <url><loc>https://koyta.org/stories</loc></url>
   <url><loc>https://koyta.org/media</loc></url>
   <url><loc>https://koyta.org/give</loc></url>
   <url><loc>https://koyta.org/where-the-money-goes</loc></url>
   <url><loc>https://koyta.org/stay-in-touch</loc></url>
   <url><loc>https://koyta.org/progress</loc></url>
+  <url><loc>https://koyta.org/social</loc></url>
   <url><loc>https://koyta.org/videos</loc></url>
   <url><loc>https://koyta.org/get-involved</loc></url>
   <url><loc>https://koyta.org/the-kipsigis</loc></url>
@@ -26,9 +28,9 @@
   <url><loc>https://koyta.org/projects/laying-hens</loc></url>
   <url><loc>https://koyta.org/projects/koyta-fields-2026</loc></url>
   <url><loc>https://koyta.org/projects/digital-skills</loc></url>
+  <url><loc>https://koyta.org/stories/peter-3-dry-weeks-green-maize</loc></url>
   <url><loc>https://koyta.org/stories/story-koyta-series-two-2026-11</loc></url>
   <url><loc>https://koyta.org/stories/story-koyta-series-2026-11</loc></url>
-  <url><loc>https://koyta.org/stories/peter-3-dry-weeks-green-maize</loc></url>
   <url><loc>https://koyta.org/stories/peter-2-counting-the-hens</loc></url>
   <url><loc>https://koyta.org/stories/peter-1-first-family-trip</loc></url>
 </urlset>

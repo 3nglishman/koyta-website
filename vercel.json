@@ -8,6 +8,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.koyta.org"
+        }
+      ],
+      "destination": "https://koyta.org/",
+      "permanent": true
+    },
+    {
       "source": "/:p*",
       "has": [
         {
