@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /give/thanks
+Disallow: /stay-in-touch/
+
+Sitemap: https://koyta.org/sitemap.xml
