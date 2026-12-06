@@ -18,14 +18,14 @@
   function visible() { return tiles.filter(function (t) { return !t.closest('[hidden]'); }); }
   function show(i) {
     cur = (i + list.length) % list.length; var t = list[cur], src = t.querySelector('img.pic-blur-fg, img:not(.pic-blur-bg)');
-    img.src = t.getAttribute('href'); img.alt = src ? src.alt : ''; cap.textContent = [t.getAttribute('data-cap'), t.getAttribute('data-tag')].filter(Boolean).join(' · ');
+    img.src = t.getAttribute('data-large') || t.getAttribute('href'); img.alt = src ? src.alt : ''; cap.textContent = [t.getAttribute('data-cap'), t.getAttribute('data-tag')].filter(Boolean).join(' · ');
   }
   function open(t) { list = visible(); show(list.indexOf(t)); if (!dlg.open) dlg.showModal(); }
   tiles.forEach(function (t) { t.addEventListener('click', function (e) { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); open(t); }); });
   dlg.querySelector('.g-close').addEventListener('click', function () { dlg.close(); });
   dlg.querySelector('.g-prev').addEventListener('click', function () { show(cur - 1); });
   dlg.querySelector('.g-next').addEventListener('click', function () { show(cur + 1); });
-  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });                // click on the dark backdrop closes
+  dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.tagName === 'FIGURE') dlg.close(); });   // a click on the dark area (the dialog or the full-height figure around the picture) closes; a click on the picture or caption does not
   dlg.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') { show(cur - 1); } else if (e.key === 'ArrowRight') { show(cur + 1); } });   // Esc closes natively
   var x0 = null;                                                                                   // swipe on a phone
   dlg.addEventListener('touchstart', function (e) { x0 = e.changedTouches[0].clientX; }, { passive: true });
