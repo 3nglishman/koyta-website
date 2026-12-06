@@ -23,14 +23,14 @@
   var bar = document.createElement('div');
   bar.className = 'consent-bar'; bar.setAttribute('role', 'region'); bar.setAttribute('aria-label', 'Visitor counting');
   var p = document.createElement('p');
-  p.textContent = 'May we count visits with Google Analytics? It sets a cookie and tells us which pages are read. Nothing is loaded unless you say yes. ';
+  p.textContent = 'May we count visits with Google Analytics? It sets a cookie; nothing loads unless you say yes. ';
   var more = document.createElement('a'); more.href = '/privacy'; more.textContent = 'Privacy';
   p.appendChild(more);
-  var yes = document.createElement('button'); yes.type = 'button'; yes.className = 'btn'; yes.textContent = 'Yes, count my visit';
+  var yes = document.createElement('button'); yes.type = 'button'; yes.className = 'btn btn-quiet'; yes.textContent = 'Yes, count my visit';
   var no = document.createElement('button'); no.type = 'button'; no.className = 'btn btn-quiet'; no.textContent = 'No thanks';
   function done(v) { set(v); bar.remove(); if (v === 'yes') load(); }
   yes.addEventListener('click', function () { done('yes'); });
   no.addEventListener('click', function () { done('no'); });
-  bar.appendChild(p); bar.appendChild(yes); bar.appendChild(no);
+  bar.appendChild(p); bar.appendChild(no); bar.appendChild(yes);   // decline first, same weight as accept (Rolly/Kip 12-06)
   document.body.appendChild(bar);
 })();
