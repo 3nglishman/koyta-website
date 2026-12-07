@@ -28,6 +28,11 @@
       ],
       "destination": "https://koyta.org/:p*",
       "permanent": true
+    },
+    {
+      "source": "/stories/milestone-julius-shopping-day",
+      "destination": "/stories/milestone-family-shopping-day",
+      "permanent": true
     }
   ],
   "headers": [
